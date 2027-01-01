@@ -1,0 +1,21 @@
+name: 功能建议
+description: 为 To-Name 提出新功能或使用体验改进建议
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: To-Name 是免费非商业使用工具，作者会结合自身维护精力评估建议，感谢理解与支持。请勿在描述中粘贴任何密钥或私人文件路径。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你在整理哪一类素材、遇到了什么不便？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的改进方式
+    validations:
+      required: true

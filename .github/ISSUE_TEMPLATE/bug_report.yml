@@ -1,0 +1,46 @@
+name: 问题反馈
+description: 报告 To-Name 使用中的异常或不符合预期的行为
+title: "[问题] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你反馈问题。提交前请确认：
+        - **不要粘贴 API Key、密码、Token、完整配置文件或未脱敏的敏感日志**。
+        - 截图请裁切到软件窗口，避免包含你的用户名、桌面其他窗口或私人目录。
+  - type: input
+    id: os_version
+    attributes:
+      label: 操作系统与版本
+      placeholder: 例如：Windows 11 64 位，缩放 150%；或 macOS 15（Apple Silicon / Intel）
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: 使用的模型方式
+      options:
+        - 内置本地引擎（安装时默认准备的模型）
+        - 本机已有模型 / 自定义模型目录
+        - 离线导入的模型
+        - 其他（请在下方说明中简述，勿附密钥）
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请写出可重复操作的步骤，可用虚构文件名举例
+      placeholder: |
+        1. 打开 To-Name，拖入虚构测试文件 Example Door Slam 01.wav
+        2. 点击「生成中文标签」
+        3. 出现的现象……
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: 期望结果与实际现象
+    validations:
+      required: true

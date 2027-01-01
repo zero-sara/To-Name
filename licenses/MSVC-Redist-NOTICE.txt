@@ -1,0 +1,25 @@
+Microsoft Visual C++ Runtime Libraries Notice
+==============================================
+
+Files distributed in this application (verified in PyInstaller onedir output):
+  - VCRUNTIME140.dll, VCRUNTIME140_1.dll (version 14.44.35211.0)
+  - MSVCP140.dll, MSVCP140_1.dll, MSVCP140_2.dll (shipped alongside Qt 6.12.1 binaries)
+
+Copyright: (C) Microsoft Corporation. All rights reserved.
+
+These runtime libraries are redistributed unmodified as permitted by the Microsoft
+Visual Studio license terms for Distributable Code (Visual C++ Runtime libraries may
+be distributed with applications subject to the applicable Visual Studio EULA).
+
+Official license terms and reference:
+  - Visual Studio license terms (Distributable Code):
+    https://visualstudio.microsoft.com/license-terms/
+  - Microsoft Learn - Redistribute Visual C++ files:
+    https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
+  - Official redistributable installer download:
+    https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+
+Note: The complete Microsoft proprietary EULA text is hosted at the official URLs above
+and is not reproduced verbatim in this offline file. No modification has been made to
+these Microsoft binaries. Users may also install the official Microsoft Visual C++ 2015-2022
+Redistributable package in place of the bundled copies.
